@@ -1,8 +1,8 @@
-# [Tytuł projektu]
+# Obszary życia w Japonii problematyczne dla nie-Japończyków. Studium oparte na społeczności r/japanlife
 
-**Zespół:** [imię i nazwisko], [imię i nazwisko]
+**Zespół:** Maksymilian Wojnarowski
 **Zajęcia:** Nowa humanistyka, kulturoznawstwo, studia magisterskie
-**Strona projektu:** [adres z GitHub Pages, np. https://nazwa-konta.github.io/nazwa-repozytorium/]
+**Strona projektu:** https://github.com/TadeuszMidlane/hc1
 
 > [!NOTE]
 > **Na laboratorium:** instrukcje krok po kroku są w [podręczniku laboratorium](docs/podrecznik/README.md).
@@ -18,30 +18,40 @@ Wypełniajcie kartę na bieżąco. Pola 1–4 przygotowujecie na start, resztę 
 ### 1. Zjawisko i pytanie badawcze
 *O co pytam?*
 
-[Wpisz jedno główne pytanie badawcze i jedno lub dwa pytania pomocnicze.]
+Japonia jest w dużej mierze społeczeństwem homogenicznym. Nie-Japończycy stanowią ledwie 3.35% mieszkańców kraju (2025 rok), co wymusza na przyjezdnych integrację z lokalną społecznością - wszak wiele narodowości nie znajduje wystarczająco dużej grupy swoich, by stworzyć lokalną społeczność oderwaną od głównego nurtu kultury japońskiej (z wyjątkami np. Chińczyków i Koreańczyków). Analiza problemów, na które napotykają członkowie subreddita r/japanlife (zakresowo ograniczonego do cudzoziemców mieszkających w Japonii) może rzucić nieco światła na ten temat.
+
+1. Jakie zasady, reguły i/lub niepisane elementy funkcjonowania w japońskim społeczeństwie są dziwne i/lub wymagające w oczach osób mieszkających, lecz nieurodzonych w Japonii?
 
 ### 2. Pojęcie lub teoria
 *Co oświetli wynik?*
 
+Ramowanie problemów wskazanych przez komentujących i próba wpisania ich w japoński dyskurs nad innością w obrębie granic Japonii.
 [Np. horyzont oczekiwań, wspólnoty interpretacyjne, kapitał kulturowy, ramowanie, teoria adaptacji.]
 
 ### 3. Źródło tekstów
 *Skąd, ile i czy wolno pobrać?*
+Komentarze z r/japanlife w serwisie Reddit. 5 postów po 30 odnoszących się do tematu komentarzy z każdego postu.
+
+Reddit zastrzega, iż conteent tworzony przez użytkowników należy do nich oraz - na prawach niewyłącznego użytku - do Reddita. Komentarze znajdują się jednak w szarej strefie: prowadzi się na ich podstawie analizy, gdyż nie do końca są one klasyfikowane jako content (termin odnosi się bardziej do tworów audiowizualnych oraz form tekstowych będących treścią posta)
+
 
 Rozpoznanie źródła: w Czacie Copilota polecenie `/zrodlo`, potem [karta źródła](prompts/karta_zrodla_szablon.md) do sprawdzenia. Jak pobrać: [przepisy](docs/przepisy/README.md) (plik, API, YouTube, scraping).
 
 | Źródło | Co z niego bierzemy | Ile tekstów | Regulamin / prawo sprawdzone? |
-|---|---|---|---|
-| [np. Wolne Lektury] | [tekst powieści] | [1] | [tak, domena publiczna] |
-| | | | |
+| https://www.reddit.com/r/japanlife/comments/twtw27/people_who_love_japan_what_do_you_think_is/ | komentarze | 30 | tak, opisane w 3.
+| https://www.reddit.com/r/japanlife/comments/1p4xl41/did_i_make_a_mistake_moving_here_chasing_a_feeling/ | komentarze | 30 | tak, opisane w 3.
+| https://www.reddit.com/r/japanlife/comments/1r3epeo/for_foreigners_who_moved_to_japan_what_advice_do/ | komentarze | 30 | tak, opisane w 3.
+| https://www.reddit.com/r/japanlife/comments/18nfafo/petty_stupid_yet_irritating_thing_about_living_in/ | komentarze | 30 | tak, opisane w 3.
+| https://www.reddit.com/r/japanlife/comments/11e0ifp/what_is_something_no_matter_how_hard_you_try_or/ | komentarze | 30 | tak, opisane w 3.
 
 ### 4. Jednostka analizy
 *Cały tekst czy fragment?*
 
-[Np. scena, rozdział, akapit, komentarz, recenzja.]
+pojedynczy komentarz
 
 ### 5. Karta kodowa
 *Pola, kategorie, definicje.*
+# ciężko powiedzieć przed wstępną kategoryzacją komentarzy
 
 | Pole | Wartości | Definicja |
 |---|---|---|
@@ -51,11 +61,13 @@ Rozpoznanie źródła: w Czacie Copilota polecenie `/zrodlo`, potem [karta źró
 ### 6. Walidacja
 *Ile tekstów sprawdzę ręcznie?*
 
+Po wylosowaniu przed model 50 komentarzy z pliku zawierającego surowe dane - ręczne kodowanie (kategoriami stworzonymi przez model) i porównanie z wynikami modelu.
 [Np. losowa próba 50 tekstów kodowana ręcznie bez patrzenia na wynik modelu; procent zgodności i kappa Cohena.]
 
 ### 7. Wizualizacja
 *Jaki wykres odpowie na pytanie?*
 
+Wykres ilości komentarzy z danej kategorii (np. edukacja, opieka zdrowotna, normy społeczne)
 [Jeden wykres, jedno pytanie.]
 
 ### 8. Analiza i porównania
@@ -66,10 +78,12 @@ Rozpoznanie źródła: w Czacie Copilota polecenie `/zrodlo`, potem [karta źró
 ### 9. Etyka i prawo
 *Dane osobowe, prawa autorskie, wybór modelu.*
 
+Nicki nie są istotne w tym projekcie, więc zostaną pominięte (w razie potrzeby osoby będą przytaczane w formie: 'komentujący')
 [Np. pseudonimizacja nicków, krótkie cytaty na stronie, surowe dane poza repozytorium.]
 
 ### 10. Czego ten projekt nie powie?
 
+Jako iż jest to analiza jednej społeczności internetowej, projekt nie stanowi kompletnej analizy zjawiska. Jest to jedynie eksploracja tematu, do którego kompletnego zbadania byłyby wymagane szeroko zakrojone badania np. ankietowe.
 [Granice: kogo nie obejmują dane, czego nie widzi metoda.]
 
 ---
